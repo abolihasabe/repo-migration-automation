@@ -1,5 +1,7 @@
 # Automated Bitbucket → GitHub Enterprise Repository Migration CLI
 
+[![CI](https://github.com/abolihasabe/repo-migration-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/abolihasabe/repo-migration-automation/actions/workflows/ci.yml)
+
 Dependency-free **Python 3** automation CLI designed to migrate **100+ repositories** from Bitbucket to GitHub Enterprise with **branch protection parity**, **`CODEOWNERS` enforcement**, **dry-run safety**, and structured audit logging — reducing per-repository migration effort from ~1 day of manual steps to **under 5 minutes**.
 
 > **Note:** Sanitized reference implementation written from scratch — zero employer code, credentials, or internal URLs.
